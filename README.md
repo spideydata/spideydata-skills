@@ -156,6 +156,17 @@ Local business leads, contacts, competitors, reviews and schema.
 - [All skills on kieapi.com](https://kieapi.com/skills)
 - [SpideyData MCP server](https://github.com/spideydata/spideydata-mcp) · [MCP setup guide](https://kieapi.com/api-docs/mcp)
 
+## Free Online Tools
+
+SpideyData also offers [free online tools](https://kieapi.com/tools) that run in the browser, with no installation required:
+
+- [LLMs.txt Generator](https://kieapi.com/tools/llms-txt-generator) - build, preview and validate an llms.txt file
+- [Free SERP Checker](https://kieapi.com/tools/free-serp-checker) - see the top 10 Google organic results for a keyword, no login
+- [Schema Markup Validator](https://kieapi.com/tools/schema-markup-validator) - check JSON-LD or HTML for structured data errors and fixes
+- [CSV to JSON Converter](https://kieapi.com/tools/csv-to-json) - convert CSV or TSV to JSON while preserving IDs as text
+- [Reddit Scraper](https://kieapi.com/tools/reddit-scraper) - list subreddit posts, export comments to CSV, or search Reddit
+- [YouTube Transcript](https://kieapi.com/tools/youtube-transcript) - get a public video's transcript and download it as TXT, SRT or VTT
+
 ## License
 
 [MIT](LICENSE) © 2026 SpideyData
